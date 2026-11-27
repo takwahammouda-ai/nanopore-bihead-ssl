@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Joint nanopore signal segmentation and basecalling with a shared encoder: code"
+type: software
+license: MIT
+authors:
+  - family-names: Hamouda
+    given-names: Takwa
+    affiliation: "RTIM Laboratory, École Nationale d'Ingénieurs de Gabès"
+  - family-names: Ejbali
+    given-names: Ridha
+    affiliation: "RTIM Laboratory, École Nationale d'Ingénieurs de Gabès"
+preferred-citation:
+  type: article
+  title: "Joint Nanopore Signal Segmentation and Basecalling with a Shared Encoder: A Leakage-Controlled Evaluation of Self-Supervised Pretraining"
+  authors:
+    - family-names: Hamouda
+      given-names: Takwa
+    - family-names: Ejbali
+      given-names: Ridha
+  journal: "Computer Methods and Programs in Biomedicine"
+  status: submitted
